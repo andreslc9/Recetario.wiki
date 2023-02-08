@@ -1,5 +1,5 @@
 #### Modelo conceptual
-* Modelo conceptual Juan Jimenez
+* [Modelo conceptual Juan Jimenez](Modelo conceptual Juan Jimenez)
 * Modelo conceptual Andres Lombo
 * Modelo conceptual unificado
 -----------
